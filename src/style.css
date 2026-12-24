@@ -1,7 +1,7 @@
-/* Hallmark · redesign: restyle · scope: app · tokens in ../assets/base.css */
+/* Tokens in ../assets/base.css */
 .add{display:grid;grid-template-columns:1fr 150px 170px auto;gap:12px}#search{max-width:280px}#progress{margin-inline-end:auto}
 .board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
-.column{border-top:2px solid var(--text);padding:12px 0;min-height:240px;display:grid;gap:12px;align-content:start}.column.over{outline:2px dashed var(--brand)}
-.task{padding:12px;display:grid;gap:8px;cursor:grab}.task .high{color:var(--text);font-weight:700}.task:active{cursor:grabbing}.task .late{display:inline-flex;align-items:center;gap:4px}.late .icon{width:16px;height:16px}
-.task p{overflow-wrap:anywhere}.task button{min-height:40px;padding:4px 12px}.task .late{color:var(--bad);font-weight:700}
+.column{border-top:1px solid var(--line);padding:12px 0;min-height:240px;display:grid;gap:12px;align-content:start}.column.over{outline:2px dashed var(--brand)}
+.task{padding:12px;display:grid;gap:8px;cursor:grab}.task .high{color:var(--text);font-weight:600}.task:active{cursor:grabbing}.task .late{display:inline-flex;align-items:center;gap:4px}.late .icon{width:16px;height:16px}
+.task p{overflow-wrap:anywhere}.task button{min-height:40px;padding:4px 12px}.task .late{color:var(--bad);font-weight:600}
 @media(max-width:800px){.add,.board{grid-template-columns:1fr}}
