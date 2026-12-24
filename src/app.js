@@ -1,3 +1,4 @@
+import { swap } from '../assets/moves.js';
 import { $, el, icon, start, store } from '../assets/base.js';
 import { add, clean, COLUMNS, isLate, move, PRIORITIES, remove, rename } from './board.js';
 
@@ -35,7 +36,7 @@ function card(task) {
 
 function draw() {
   const shown = tasks.filter((x) => x.text.toLowerCase().includes(query.toLowerCase()));
-  $('#board').replaceChildren(...COLUMNS.map((column) => {
+  swap($('#board'), COLUMNS.map((column) => {
     const mine = shown.filter((x) => x.column === column);
     const box = el('section', { className: 'column', ondragover: (e) => { if (dragged) { e.preventDefault(); box.classList.add('over'); } }, ondragleave: () => box.classList.remove('over'),
       ondrop: (e) => { if (!dragged) return; e.preventDefault(); change(move(tasks, dragged, column)); } }, el('h2', { textContent: `${t[column]} (${mine.length})` }), mine.map(card));
