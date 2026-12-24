@@ -5,17 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>لوحة</title>
 <meta name="description" content="A task board that stays in your browser">
+<meta name="theme-color" content="#f4f1e8">
+<meta property="og:title" content="لوحة">
+<meta property="og:description" content="A task board that stays in your browser">
+<meta property="og:image" content="https://benchachourb.github.io/media/lawha-ar.webp">
 <link rel="icon" href="assets/icon.svg">
+<link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="assets/base.js">
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="src/style.css">
 </head>
 <body>
 <header class="bar"></header>
 <main class="app">
+  <div class="intro"><h1 data-t="heading"></h1><p class="lead muted" data-t="note"></p></div>
   <form id="add" class="card add"><input name="text" required maxlength="200" data-label="task" autocomplete="off"><select name="priority" data-label="priority"></select><input name="due" type="date" data-label="due"><button class="primary" data-t="add"></button></form>
   <div class="row"><input id="search" type="search" data-label="search"><span id="progress" class="muted"></span><button id="undo" type="button" data-t="undo"></button></div>
   <div id="board" class="board"></div>
-  <p class="muted small" data-t="note"></p>
 </main>
 <script type="module" src="src/app.js"></script>
 </body>
